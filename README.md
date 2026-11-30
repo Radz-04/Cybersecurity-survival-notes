@@ -74,3 +74,15 @@ All contributions are reviewed before being merged to help keep the documentatio
 This project is licensed under the [MIT License](./LICENSE).
 
 You are free to use, modify, and share the material under the terms of the license, including retaining the original copyright and license notice.
+
+### Disclaimer
+
+This repository is intended for educational purposes, cybersecurity learning, and authorized security testing only.
+
+The examples, commands, scripts, techniques, and documentation provided are offered for informational purposes. Users are solely responsible for how they use this material and must ensure that their activities comply with applicable laws and regulations.
+
+Do not use the information in this repository against systems, networks, or accounts without explicit authorization from their owners.
+
+The author does not encourage or condone unauthorized access, malicious activity, or illegal use of the material.
+
+The content is provided "AS IS", without warranties of any kind, as described in the MIT License.
