@@ -16,7 +16,7 @@ A domain name is made up of different labels separated by dots (`.`). Each label
 
 Consider the following domain name:
 
-`admin.tryhackme.com`
+`admin.tryhackme.com `
 
 Its components are:
 
