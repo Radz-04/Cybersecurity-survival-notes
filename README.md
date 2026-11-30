@@ -75,7 +75,7 @@ This project is licensed under the [MIT License](./LICENSE).
 
 You are free to use, modify, and share the material under the terms of the license, including retaining the original copyright and license notice.
 
-### Disclaimer
+## Disclaimer
 
 This repository is intended for educational purposes, cybersecurity learning, and authorized security testing only.
 
