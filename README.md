@@ -54,7 +54,8 @@ Technical explanations, command examples, and reference material for students an
   
 ### 📁 [Labs and Machines](./Lab-and-Machine/)
 * **[Letter — TryHackMe](./Lab-and-Machine/Letter-THM.md)** — An OSINT investigation using a damaged letter and historical records to find a postal code, name, and age.
-
+* **[Lookup — TryHackMe](./Lab-and-Machine/Lookup-THM.md)** — Web enumeration, username discovery, elFinder exploitation, Linux privilege escalation, and SUID/PATH hijacking.
+* 
 ## About the Project
 
 Cybersecurity Survival Notes is an open-source project created and maintained by [Radzivon Ferrigni Dioguardi](https://github.com/Radz-04).
