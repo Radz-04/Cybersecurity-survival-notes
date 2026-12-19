@@ -74,6 +74,7 @@ Technical explanations, command examples, and reference material for students an
 * **[Information Gathering](./Penetration-Testing/Information-Gathering.md):** Reconnaissance methodology, OSINT, DNS enumeration, subdomain discovery, web fingerprinting, and network scanning.
 * **[Footprinting and Scanning](./Penetration-Testing/Footprinting-and-Scanning.md):** Network mapping, TCP/IP fundamentals, host discovery, TCP/UDP port scanning, service and OS detection, NSE, firewall and IDS/IPS analysis, scan optimization, and result interpretation.
 * **[Enumeration](./Penetration-Testing/Enumeration.md):** Service identification, Nmap Scripting Engine (NSE), Metasploit auxiliary scanners, subnet pivoting (`autoroute` and SOCKS5), and protocol-specific enumeration across FTP, SSH, SMTP, DNS, HTTP/S, SMB/NetBIOS, SNMP, LDAP/AD, RPC/NFS, databases, RDP, and WinRM.
+* **[Google Dorking](Penetration-Testing/Google-Dorking.md):** Advanced search operators, OSINT, passive reconnaissance, information disclosure, and defensive countermeasures.
 
 ### 📁 [Labs and Machines](./Lab-and-Machine/)
 
