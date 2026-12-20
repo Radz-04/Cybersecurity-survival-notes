@@ -79,6 +79,7 @@ Technical explanations, command examples, and reference material for students an
 
 * **[OSINT Fundamentals](./Osint/Fundamentals.md):** Open-source intelligence, information sources, active and passive reconnaissance, intelligence cycle, OSINT Framework, metadata analysis, source verification, and reporting.
 * **[Google Dorking](./Osint/Google-Dorking.md):** Advanced search operators, search engine indexing, passive reconnaissance, information disclosure, and defensive countermeasures.
+* **[Shodan](./Osint/Tools/Shodan.md):** Internet-facing service discovery, banner analysis, search filters, external attack surface assessment, CLI, API, and defensive countermeasures.
 
 ### 📁 [Labs and Machines](./Lab-and-Machine/)
 
