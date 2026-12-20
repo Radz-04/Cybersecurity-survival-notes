@@ -12,6 +12,8 @@ on:
       - 'Cybersecurity-fundamentals/**'
       - '.github/workflows/pages.yaml'
       - 'Penetration-Testing/**'
+      - 'Penetration-Testing/**'
+      - 'Osint/**'
       - 'Lab-and-Machine/**'
   workflow_dispatch:
 
