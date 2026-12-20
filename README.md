@@ -36,6 +36,7 @@ Technical explanations, command examples, and reference material for students an
 - [Tools](#-tools)
 - [Networking](#-networking)
 - [Penetration Testing](#-penetration-testing)
+- [OSINT](#-osint)
 - [Labs and Machines](#-labs-and-machines)
 - [About the Project](#about-the-project)
 - [Contributing](#contributing)
