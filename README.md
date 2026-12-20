@@ -27,7 +27,6 @@ Technical explanations, command examples, and reference material for students an
 
 🌐 **[Website](https://radz-04.github.io/Cybersecurity-survival-notes/)**
 
-💬 **[Discussions](https://github.com/Radz-04/Cybersecurity-survival-notes/discussions)**
 
 ## Contents
 
