@@ -19,8 +19,6 @@ It can provide information about:
 
 Shodan is used in OSINT, penetration testing, threat intelligence, vulnerability management and attack surface management.
 
----
-
 ## How Shodan Works
 
 Shodan uses automated scanners to communicate with Internet-facing services and collect information about them.
@@ -48,8 +46,6 @@ Searching information already indexed by Shodan is generally considered passive 
 However, Shodan itself uses active scanning to collect information.
 
 Shodan also supports on-demand scanning, which generates network traffic towards the requested systems.
-
----
 
 ## Service Banners
 
@@ -79,8 +75,6 @@ Not every property is available for every banner.
 
 By default, ordinary keyword searches are performed against the `data` property. Search filters allow other properties to be queried.
 
----
-
 ## Search Syntax
 
 Shodan filters follow this syntax:
@@ -98,8 +92,6 @@ Multiple filters separated by spaces narrow down the results using AND logic.
 Comma-separated values allow multiple alternatives within the same filter.
 
 Advanced Boolean queries using explicit AND/OR operators and parentheses with filters or phrases require a Corporate or Enterprise plan.
-
----
 
 ## Search Filters
 
@@ -162,10 +154,7 @@ A port number alone does not reliably identify a service. Services can also run 
 
 The `vuln` filter is restricted to higher API plans.
 
-The complete list of available filters is maintained in the
-[official Filter Reference](https://www.shodan.io/search/filters).
-
----
+The complete list of available filters is maintained in the [official Filter Reference](https://www.shodan.io/search/filters).
 
 ## Host Information
 
@@ -183,8 +172,6 @@ Depending on the available data, a host page can display:
 - Associated vulnerabilities
 
 The information represents services observed during previous scans and does not guarantee their current availability.
-
----
 
 ## Vulnerability Assessment
 
@@ -216,8 +203,6 @@ For example, software may have received security patches without changing the ex
 A vulnerability listed by Shodan should not automatically be considered proof that a system can be compromised.
 
 Additional verification is necessary.
-
----
 
 ## Command-Line Interface (CLI)
 
@@ -281,8 +266,6 @@ The `convert` command supports formats including CSV, XLSX and KML.
 
 Keeping the original JSON file preserves collected information that may be lost during format conversion.
 
----
-
 ## Facets
 
 Facets provide statistical information about matching search results.
@@ -297,8 +280,6 @@ They can be used to analyze the distribution of:
 - Software products
 
 The `shodan stats` command provides access to facet analysis from the command line.
-
----
 
 ## Shodan API
 
@@ -337,8 +318,6 @@ One scan credit allows one IP address to be scanned.
 
 The exact available credits depend on the account plan.
 
----
-
 ## Shodan Products
 
 | Product | Description |
@@ -349,8 +328,6 @@ The exact available credits depend on the account plan.
 | [Shodan Images](https://images.shodan.io/) | Browse collected service screenshots and images |
 | [Shodan Trends](https://trends.shodan.io/) | Analyze historical changes in Internet exposure |
 | [InternetDB](https://internetdb.shodan.io/) | Retrieve summarized network information associated with IP addresses |
-
----
 
 ## Shodan vs Google vs Nmap
 
@@ -364,8 +341,6 @@ The exact available credits depend on the account plan.
 Shodan and Nmap are complementary tools.
 
 Shodan provides information previously collected about Internet-facing services, while Nmap can communicate directly with authorized targets to investigate their current network exposure.
-
----
 
 ## Defensive Use Cases
 
@@ -381,8 +356,6 @@ Shodan can assist security teams with:
 - Supporting vulnerability assessments.
 
 Shodan findings should be compared with internal asset inventories and verified through authorized security assessments.
-
----
 
 ## Limitations
 
@@ -406,8 +379,6 @@ Other limitations include:
 
 The absence of results does not prove that a system is secure.
 
----
-
 ## Defensive Countermeasures
 
 Organizations can reduce unnecessary Internet exposure by:
@@ -422,8 +393,6 @@ Organizations can reduce unnecessary Internet exposure by:
 - Reviewing firewall and access control configurations.
 
 The objective is to reduce actual attack surface, not simply to prevent systems from appearing in Shodan.
-
----
 
 ## References
 
